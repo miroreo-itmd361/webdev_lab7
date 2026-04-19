@@ -1,4 +1,26 @@
 td, th {
 	border: 1px solid;
-  }
-  
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: darkslategray;
+  color: lightcoral;
+}
+table {
+  max-width: 65rem;
+}
+tr:nth-of-type(2n) {
+  background-color: gray;
+}
+tr>td:first-child {
+  font-family: inherit;
+  font-weight: bold;
+}
+tr>td {
+  font-family: monospace;
+}
+
+img {
+  border-radius: 100%;
+}
